@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "SangerID-16S: flujo automatizado en R para identificación molecular y filogenética (16S rRNA) en múltiples bases de datos"
+message: "Si utiliza este flujo de trabajo o el material del curso en una investigación, tesis o clase, por favor cítelo de la siguiente manera."
+type: software
+version: "1.0.0"
+date-released: "2026-12-08"
+license: MIT
+repository-code: "https://github.com/ozono7/SangerID-16S"
+authors:
+  - family-names: "Torres Martínez"
+    given-names: "José Juan"
+    orcid: "https://orcid.org/0009-0002-0033-2286"
+    email: "josejuan.torres@uaslp.mx"
+    affiliation: "Laboratorio de Biotecnología Molecular (FCQ-UASLP) · Unidad de Genómica Aplicada (FCB-UAdeC)"
+keywords:
+  - bioinformatics
+  - 16S rRNA
+  - Sanger sequencing
+  - bacterial taxonomy
+  - phylogenetics
+  - Maximum Likelihood
+  - R
+  - Bioconductor
+  - NCBI RefSeq
+  - SILVA
+  - GTDB
+  - RDP
+  - reproducible research

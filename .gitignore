@@ -1,0 +1,16 @@
+# Archivos del sistema operativo y RStudio
+.DS_Store
+Thumbs.db
+.Rhistory
+.RData
+.Rproj.user/
+*.log
+
+# Bases de datos pesadas (>100 MB no permitidos por GitHub; se descargan automáticamente al 1er uso)
+bases_datos_referencia/*.gz
+bases_datos_referencia/*.fasta
+bases_datos_referencia/*.rds
+
+# Resultados generados localmente por cada usuario (el repositorio en GitHub inicia limpio)
+resultados/*
+!resultados/.gitkeep

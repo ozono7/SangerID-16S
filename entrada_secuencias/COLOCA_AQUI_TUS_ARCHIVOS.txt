@@ -1,0 +1,26 @@
+========================================================================
+  COLOCA AQUÍ TUS ARCHIVOS DE SECUENCIACIÓN 16S rRNA
+========================================================================
+
+Formatos aceptados automáticamente (1, 5, 10 o cualquier cantidad):
+  1) Cromatogramas Sanger bidireccionales (.ab1) en pares Forward + Reverse
+     Ejemplos de nombres reconocidos automáticamente:
+       Muestra1-U1.ab1     y  Muestra1-U2.ab1
+       CepaA_27F.ab1       y  CepaA_1492R.ab1
+       Aislado3_Fwd.ab1    y  Aislado3_Rev.ab1
+       B01_F.ab1           y  B01_R.ab1
+
+  2) Cromatogramas Sanger individuales (.ab1) de una sola hebra.
+
+  3) Secuencias ya ensambladas (.fasta, .fa, .fna, .fas) — simples o multi-FASTA.
+
+¿Qué ocurre después de pegar tus archivos aquí?
+  - Ejecuta EJECUTAR_AQUI_EN_RSTUDIO.R (en RStudio) o haz doble clic en
+    EJECUTAR_ANALISIS_macOS.command (Mac) / EJECUTAR_ANALISIS_Windows.bat (Windows).
+  - El pipeline los detecta, orienta 5'->3', ensambla, identifica en 4 bases
+    de datos y guarda TODOS los resultados en una carpeta nueva con fecha dentro
+    de 'resultados/' SIN borrar tus análisis anteriores.
+
+¿Quieres probar primero sin archivos propios?
+  Ejecuta: Rscript scripts/SangerID_16S_Pipeline_Universal.R --demo
+  (o copia los 12 archivos .ab1 desde 'datos_ejemplo_BAL/' hacia esta carpeta).
